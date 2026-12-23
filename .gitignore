@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Private files
+.env
+.env.*
+*.log
+
+# Temporary output
+output/
+temp/
+*.csv
+
+# Model weights
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Build artifacts
+dist/
+build/
+*.zip

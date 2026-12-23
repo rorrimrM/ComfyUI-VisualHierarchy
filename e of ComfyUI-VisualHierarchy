@@ -1,0 +1,30 @@
+ .gitignore                                      |  36 [32m+++++++[m
+ ComfyUI-VisualHierarchy                         |   1 [32m+[m
+ README.assets/ComfyUI_temp_cmiep_00001_.png     | Bin [31m0[m -> [32m7821050[m bytes
+ README.assets/ComfyUI_temp_inmpu_00005_.png     | Bin [31m0[m -> [32m2392892[m bytes
+ README.assets/ComfyUI_temp_qppec_00003_.png     | Bin [31m0[m -> [32m4597600[m bytes
+ README.assets/ComfyUI_temp_sfoja_00001_.png     | Bin [31m0[m -> [32m204862[m bytes
+ README.assets/ComfyUI_temp_yztrp_00001_.png     | Bin [31m0[m -> [32m4633212[m bytes
+ README.md                                       |  78 [32m++++++++++++++[m
+ README_zn.md                                    |  78 [32m++++++++++++++[m
+ __init__.py                                     |  41 [32m++++++++[m
+ assets/ComfyUI_temp_cmiep_00001_.png            | Bin [31m0[m -> [32m7821050[m bytes
+ assets/ComfyUI_temp_hvxib_00001_.png            | Bin [31m0[m -> [32m7938421[m bytes
+ assets/ComfyUI_temp_inmpu_00005_.png            | Bin [31m0[m -> [32m2392892[m bytes
+ assets/ComfyUI_temp_qppec_00003_.png            | Bin [31m0[m -> [32m4597600[m bytes
+ assets/ComfyUI_temp_sfoja_00001_.png            | Bin [31m0[m -> [32m204862[m bytes
+ assets/ComfyUI_temp_sfoja_00004_.png            | Bin [31m0[m -> [32m112326[m bytes
+ assets/ComfyUI_temp_yztrp_00001_.png            | Bin [31m0[m -> [32m4633212[m bytes
+ assets/scenery.jpg                              | Bin [31m0[m -> [32m106203[m bytes
+ core/__init__.py                                |   1 [32m+[m
+ core/image_utils.py                             | 134 [32m++++++++++++++++++++++++[m
+ core/metrics.py                                 |  67 [32m++++++++++++[m
+ core/regional_contrast.py                       |   2 [32m+[m
+ core/regional_detail.py                         |   2 [32m+[m
+ nodes/__init__.py                               |   1 [32m+[m
+ requirements.txt                                |   1 [32m+[m
+ workflow/01_manual_pixel.json                   |   1 [32m+[m
+ workflow/02_manual_diffusion.json               |   1 [32m+[m
+ workflow/03_auto_pixel_florence_sam2.json       |   1 [32m+[m
+ workflow/04_hybrid_diffusion_florence_sam2.json |   1 [32m+[m
+ 29 files changed, 446 insertions(+)

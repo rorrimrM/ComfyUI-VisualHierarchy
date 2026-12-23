@@ -1,8 +1,6 @@
 # ComfyUI-VisualHierarchy
 
-```
-[English](README.md) | 简体中文
-```
+[English](./README.md) | **简体中文**
 
 **面向 AI 生成图像的视觉层级控制插件。**
 

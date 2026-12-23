@@ -1,8 +1,6 @@
 # ComfyUI-VisualHierarchy
 
-```
-English | [简体中文](README_zn.md)
-```
+**English** | [简体中文](./README_zn.md)
 
 **A visual hierarchy control plugin for AI-generated images.**
 
